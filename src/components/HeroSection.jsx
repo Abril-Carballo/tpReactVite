@@ -4,7 +4,7 @@ const HeroSection = () => {
   return (
     <main className="flex items-center justify-between px-8 py-16">
       {/* Left Side - Text Content */}
-      <div className="w-1/2 pr-16">
+      <div className="w-1/2 pr-16 ml-16">
         <h1 className="text-6xl font-bold text-black leading-tight mb-8">
           Charity Is An<br />
           Act Of A Soft<br />
@@ -12,40 +12,79 @@ const HeroSection = () => {
         </h1>
         
         <p className="text-black text-lg mb-8 leading-relaxed">
-          What together we have. We are helping over 15,000 to 
-          finding just like yourself create and sustain 
+          We've spent the last 5 years helping over 25,000000<br />
+          teams just like yourself create and sustain<br />
           successful online support.
         </p>
 
         {/* Button and Play Icon */}
         <div className="flex items-center space-x-8">
-          <button className="text-white px-8 py-4 rounded font-semibold transition-colors" style={{ backgroundColor: '#00715D' }}>
+          <button className="text-white px-9 py-5 rounded transition-colors" style={{ backgroundColor: '#00715D' }}>
             Donate Now
           </button>
           
-          {/* Play Button with Circle Design */}
+          {/* Decorative wavy line */}
+          <div className="flex items-center">
+            <svg width="80" height="20" viewBox="0 0 80 20" className="mx-4">
+              <path 
+                d="M 0 10 Q 10 0 20 10 T 40 10 T 60 10 T 80 10" 
+                stroke="#999" 
+                strokeWidth="2" 
+                fill="none"
+                strokeDasharray="2,2"
+              />
+            </svg>
+          </div>
+          
           <div className="relative">
-            <div className="w-16 h-16 rounded-full flex items-center justify-center cursor-pointer transition-colors" style={{ backgroundColor: '#FDD65B' }}>
+          {/* Main Play Button - Center */}
+            <div className="w-12 h-12 bg-yellow-300 rounded-full flex items-center justify-center cursor-pointer hover:bg-yellow-200 transition-colors z-10">
+            {/* Play Icon */}
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M8 5v14l11-7z" fill="#000" />
+              </svg>
             </div>
-            {/* Dotted Circle Around Play Button */}
-            <div className="absolute -inset-4 border-2 border-dotted border-black rounded-full"></div>
+
+            {/* Circular Text */}
+            <div className="absolute -inset-6 rounded-full flex items-center justify-center">
+              <svg className="w-full h-full" viewBox="0 0 120 120">
+                <defs>
+                  <path
+                    id="circle-path"
+                    d="M 60, 60 m -50, 0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0"
+                    fill="none"
+                    stroke="none"
+                  />
+                </defs>
+                <text
+                  className="text-xs font-medium fill-gray-600 uppercase"
+                  style={{ fontSize: '10px', letterSpacing: '3px', }}
+                  >
+                  <textPath href="#circle-path" startOffset="0%">
+                    Learn about us  Watch this video  Learn about us 
+                  </textPath>
+                </text>
+              </svg>
+            </div>
           </div>
         </div>
 
         {/* Social Links */}
-        <div className="flex space-x-8 mt-16">
+        <div className="flex space-x-13 mt-16">
           <a href="#" className="text-black hover:text-gray-800 font-medium">Youtube</a>
+          <span className="text-gray-400">•</span>
           <a href="#" className="text-black hover:text-gray-800 font-medium">Facebook</a>
+          <span className="text-gray-400">•</span>
           <a href="#" className="text-black hover:text-gray-800 font-medium">Instagram</a>
         </div>
       </div>
 
       {/* Right Side - Image */}
-      <div className="w-1/2">
+      <div className="w-5/12 mr-45 pl-0">
         <img 
           src="img/papanene.png" 
           alt="Man helping a child" 
-          className="w-full h-auto object-cover"
+          className=" h-auto object-cover"
         />
       </div>
     </main>

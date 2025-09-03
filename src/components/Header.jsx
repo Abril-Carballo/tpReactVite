@@ -6,10 +6,12 @@ const Header = () => {
       <div className="text-2xl font-bold text-black">
         Ta:
       </div>
-      <nav className="flex space-x-8">
+      <nav className="flex space-x-18 mt-8">
         <a href="#" className="text-black hover:text-gray-800 font-medium">About Us</a>
+        <p className="font-bold"> · </p>
         <a href="#" className="text-black hover:text-gray-800 font-medium">Campaign</a>
-        <a href="#" className="text-black hover:text-gray-800 font-medium">Contact Us</a>
+        <p className="font-bold"> · </p>
+        <a href="#" className="text-black font-medium mr-30">Contact Us</a>
       </nav>
     </header>
   );
