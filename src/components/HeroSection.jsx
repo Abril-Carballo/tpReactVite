@@ -1,17 +1,18 @@
 import React from 'react';
+import '@fontsource/playfair-display/700.css'; // Bold
 
 const HeroSection = () => {
   return (
     <main className="flex items-center justify-between px-8 py-16">
       {/* Left Side - Text Content */}
-      <div className="w-1/2 pr-16 ml-16">
-        <h1 className="text-6xl font-bold text-black leading-tight mb-8">
+      <div className="w-1/2 pr-16 ml-20">
+        <h1 className="text-8xl font-bold text-black leading-tight mb-8" style={{ fontFamily: 'Abril Fatface, serif' }}>
           Charity Is An<br />
           Act Of A Soft<br />
           Heart.
         </h1>
         
-        <p className="text-black text-lg mb-8 leading-relaxed">
+        <p className="text-black text-lg mb-15 leading-relaxed">
           We've spent the last 5 years helping over 25,000000<br />
           teams just like yourself create and sustain<br />
           successful online support.
@@ -46,7 +47,7 @@ const HeroSection = () => {
             </div>
 
             {/* Circular Text */}
-            <div className="absolute -inset-6 rounded-full flex items-center justify-center">
+            <div className="absolute -inset-9 rounded-full flex items-center justify-center">
               <svg className="w-full h-full" viewBox="0 0 120 120">
                 <defs>
                   <path
@@ -80,7 +81,7 @@ const HeroSection = () => {
       </div>
 
       {/* Right Side - Image */}
-      <div className="w-5/12 mr-45 pl-0">
+      <div className="w-5/12 mr-48 pl-0">
         <img 
           src="img/papanene.png" 
           alt="Man helping a child" 

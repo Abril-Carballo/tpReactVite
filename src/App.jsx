@@ -1,6 +1,9 @@
 import React from 'react'
 import Header from './components/Header'
 import HeroSection from './components/HeroSection'
+import StatsSection from './components/StatsSection';
+import CommunitySection from './components/CommunitySection';
+
 
 function App() {
   return (
@@ -15,6 +18,8 @@ function App() {
       <div className="relative z-10">
         <Header />
         <HeroSection />
+        <StatsSection />    
+        <CommunitySection />
       </div>
     </div>
   );
