@@ -2,7 +2,7 @@ import React from 'react';
 
 const CommunitySection = () => {
   return (
-    <div className="bg-orange-50 py-16 px-6">
+    <div className="bg-50 py-16 px-6" style={{ backgroundColor: '#F9F5E8' }}>
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="mb-12">

@@ -1,12 +1,12 @@
 import React from 'react';
-import '@fontsource/playfair-display/700.css'; // Bold
+
 
 const HeroSection = () => {
   return (
     <main className="flex items-center justify-between px-8 py-16">
       {/* Left Side - Text Content */}
       <div className="w-1/2 pr-16 ml-20">
-        <h1 className="text-8xl font-bold text-black leading-tight mb-8" style={{ fontFamily: 'Abril Fatface, serif' }}>
+        <h1 className="text-8xl font-bold text-black leading-tight mb-8" style={{ fontFamily: 'Bogart' }}>
           Charity Is An<br />
           Act Of A Soft<br />
           Heart.

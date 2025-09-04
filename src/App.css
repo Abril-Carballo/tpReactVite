@@ -1,0 +1,11 @@
+@font-face {
+  font-family: 'Bogart';
+  src: url('./assets/fonts/Bogart-Black-trial.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Opcional: ponerla como fuente general */
+body {
+  font-family: 'Bogart', sans-serif;
+}
