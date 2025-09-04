@@ -4,6 +4,8 @@ import HeroSection from './components/HeroSection'
 import StatsSection from './components/StatsSection';
 import CommunitySection from './components/CommunitySection';
 import AboutSection from './components/AboutSection';
+import TeamSection from './components/TeamSection';
+import TestimonialSection from './components/TestimonialSection';
 
 function App() {
   return (
@@ -27,6 +29,8 @@ function App() {
       <StatsSection />
       <CommunitySection />
       <AboutSection />
+      <TeamSection />
+      <TestimonialSection />
     </div>
   );
 };
