@@ -6,25 +6,25 @@ const TeamSection = () => {
       name: "Lily gomez",
       role: "Founder",
       image: "./img/chica1.png",
-      circleColor: "#FDD65B" // Amarillo
+
     },
     {
       name: "Dm Lincoln",
       role: "Co-Founder",
-      image: "/src/imagenes/dm-lincoln.jpg",
-      circleColor: "#00715D" // Verde
+      image: "./img/chico2.png",
+
     },
     {
       name: "Serena Mei",
       role: "Manager",
-      image: "/src/imagenes/serena-mei.jpg",
-      circleColor: "#FDD65B" // Amarillo
+      image: "./img/chica3.png",
+      
     },
     {
       name: "Abdel Latif",
       role: "Supervisor",
-      image: "/src/imagenes/abdel-latif.jpg",
-      circleColor: "#00715D" // Verde
+      image: "./img/chico4.png",
+
     }
   ];
 
@@ -38,48 +38,22 @@ const TeamSection = () => {
               Our Team
             </h2>
             {/* Decorative line */}
-            <div className="w-16 h-1 bg-gray-400 mx-auto"></div>
+            <div className="w-16 h-1 bg-black mx-auto"></div>
           </div>
 
           {/* Team Members Grid */}
           <div className="grid grid-cols-4 gap-12">
             {teamMembers.map((member, index) => (
               <div key={index} className="text-center">
-                {/* Photo with colored circle background */}
-                <div className="relative mx-auto mb-6 w-48 h-48">
-                  {/* Colored circle background */}
-                  <div 
-                    className="absolute inset-0 rounded-full"
-                    style={{ backgroundColor: member.circleColor }}
-                  ></div>
-                  
+                
+                <div className="relative mx-auto mb-5 w-50 h-50">
                   {/* Photo */}
-                  <div className="absolute inset-4 rounded-full overflow-hidden">
+                  <div className="absolute inset-1rflow-hidden">
                     <img 
                       src={member.image}
                       alt={member.name}
                       className="w-full h-full object-cover"
                     />
-                  </div>
-                  
-                  {/* Decorative arcs */}
-                  <div className="absolute -inset-2">
-                    <svg className="w-full h-full" viewBox="0 0 200 200">
-                      <path
-                        d="M 30 60 A 80 80 0 0 1 60 30"
-                        fill="none"
-                        stroke={member.circleColor}
-                        strokeWidth="4"
-                        strokeLinecap="round"
-                      />
-                      <path
-                        d="M 140 30 A 80 80 0 0 1 170 60"
-                        fill="none"
-                        stroke={member.circleColor}
-                        strokeWidth="4"
-                        strokeLinecap="round"
-                      />
-                    </svg>
                   </div>
                 </div>
                 

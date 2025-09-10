@@ -6,7 +6,7 @@ const HeroSection = () => {
     <main className="flex items-center justify-between px-8 py-16">
       {/* Left Side - Text Content */}
       <div className="w-1/2 pr-16 ml-20">
-        <h1 className="text-8xl font-bold text-black leading-tight mb-8" style={{ fontFamily: 'Bogart' }}>
+        <h1 className="text-8xl font-bold text-black leading-tight mb-8 font-fraunces">
           Charity Is An<br />
           Act Of A Soft<br />
           Heart.

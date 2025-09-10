@@ -1,11 +1,12 @@
 import React from 'react'
+import "tailwindcss"
 import Header from './components/Header'
 import HeroSection from './components/HeroSection'
 import StatsSection from './components/StatsSection';
 import CommunitySection from './components/CommunitySection';
 import AboutSection from './components/AboutSection';
 import TeamSection from './components/TeamSection';
-import TestimonialSection from './components/TestimonialSection';
+import Comentarios from './components/Comentarios';
 
 function App() {
   return (
@@ -30,7 +31,7 @@ function App() {
       <CommunitySection />
       <AboutSection />
       <TeamSection />
-      <TestimonialSection />
+      <Comentarios />
     </div>
   );
 };
