@@ -21,7 +21,7 @@ const AboutSection = () => {
                 style={{
                   borderRadius: "50% 50% 0 0",  // semicircular
                   width: "100%",
-                  height: "400px",
+                  height: "450px",
                 }}
               >
                 <img
@@ -33,15 +33,20 @@ const AboutSection = () => {
             </div>
 
             {/* Texto */}
-            <div className="w-[600px] bg-white p-10 flex flex-col justify-between relative -ml-20 z-0 pl-28">
-
-              <blockquote className="text-gray-700 text-xl mb-8 leading-relaxed font-light">
-                "The legal definition of a charitable organization (and of charity) varies between countries and in some instances regions of the country. The regulation, the tax treatment, and the way in which charity law affects charitable organizations also vary."
+            <div className="w-[700px] bg-white pt-10 flex flex-col relative -ml-20 z-0 pl-40 pr-8">
+              <h1 className="text-6xl font-bold text-black leading-tight mb-4 font-fraunces">About Us</h1>
+              <div className="w-17 h-0.5 bg-black mb-4"></div>
+              <blockquote className="text-gray-700 text-l mb-8 leading-relaxed font-light font-poppins">
+                 The legal definition of a charitable organization (and of <br /> charity) varies between countries and in some instances <br /> regions of the country. The regulation, the tax treatment, and the way in which charity law affects charitable organizations also vary.
               </blockquote>
 
               <div className="mb-8">
-                <h3 className="font-bold text-gray-800 text-xl mb-1">Our Team</h3>
-                <p className="text-gray-500 text-sm">Charity Organization</p>
+              <button 
+                className="font-bold text-gray-800 text-lg underline font-poppins cursor-pointer"
+                onClick={() => console.log("¡Clickeado!")}>
+                Read More
+              </button>
+
               </div>
             </div>
           </div>

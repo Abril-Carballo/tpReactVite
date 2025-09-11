@@ -2,6 +2,8 @@ import React from 'react'
 
 // Supports weights 100-900
 import '@fontsource-variable/fraunces';
+import '@fontsource/poppins';
+
 
 import Header from './components/Header'
 import HeroSection from './components/HeroSection'
