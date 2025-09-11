@@ -58,11 +58,11 @@ const HeroSection = () => {
                   />
                 </defs>
                 <text
-                  className="text-xs font-medium fill-gray-600 uppercase"
-                  style={{ fontSize: '10px', letterSpacing: '3px', }}
+                  className="text-xs font-medium fill-gray-600 text-center"
+                  style={{ fontSize: '14px', letterSpacing: '3px', }}
                   >
                   <textPath href="#circle-path" startOffset="0%">
-                    Learn about us  Watch this video  Learn about us 
+                    Learn about us  Watch this video  
                   </textPath>
                 </text>
               </svg>
