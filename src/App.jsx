@@ -12,6 +12,8 @@ import CommunitySection from './components/CommunitySection';
 import AboutSection from './components/AboutSection';
 import TeamSection from './components/TeamSection';
 import Comentarios from './components/Comentarios';
+import Lasterhero from './components/Lasterhero';
+import Footer from './components/Footer';
 
 function App() {
   return (
@@ -37,6 +39,10 @@ function App() {
       <AboutSection />
       <TeamSection />
       <Comentarios />
+      <Lasterhero />
+
+      {/* Footer */}
+      <Footer />
     </div>
   );
 };

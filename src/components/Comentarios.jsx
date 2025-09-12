@@ -1,59 +1,56 @@
 const Comentarios = () => {
   return (
-    <div className="bg-[#F9F4E8] py-20">
-      <div className="max-w-7xl mx-auto px-6">
-        {/* Contenedor principal: imagen + rectángulo */}
-        <div className="flex items-start justify-center gap-0 relative"> {/* items start es para alinear arriba */}
-          
-          {/* Imagen semicircular */}
-          <div className="w-[400px] relative z-10">
+    <section style={{ backgroundColor: '#F9F5E8' }}>
+      {/* Línea gris superior */}
+      <div></div>
 
-            <div
-              className="relative overflow-hidden"
-              style={{
-                borderRadius: "0 0 50% 50%",  // semicircular
-                width: "100%",
-                height: "400px",              // altura antes del semicirculo
-              }}
-            >
+      <div className="flex justify-center py-16 relative">
+        {/* Contenedor más chico */}
+        <div className="flex items-center w-[70%] bg-white relative">
+          {/* Imagen alineada al borde inferior */}
+          <div className="absolute left-0 top-0  z-20">
+            <div className="w-[380px] h-[380px] bg-[#d1bfa7] rounded-b-full overflow-hidden">
               <img
-                src="./img/chicoEstrella.png"
-                alt="Mustafa Kamal - smiling man with glasses and bow tie"
-                className="w-full h-full object-cover"
+                src="./img/chicoEstrella.jpg"
+                alt="About us"
+                className="w-full h-full object-cover object-top"
               />
             </div>
-          </div>
-
-          {/* Texto */}
-          <div className="w-[600px] bg-white p-10 flex flex-col justify-between relative -ml-20 z-0 pl-38">
-
-            <blockquote className="text-gray-700 text-xl mb-8 leading-relaxed font-light">
-              "We're very happy that the challenge went well, and we're grateful that we have a partner in Charity Challenge whom we could trust to take the best possible care of our supporters."
-            </blockquote>
-
-            <div className="mb-8">
-              <h3 className="font-bold text-gray-800 text-xl mb-1">Mustafa Kamal</h3>
-              <p className="text-gray-500 text-sm">Ceo, Toogle</p>
+            <div className="absolute top-0 left-0 bg-[#00715F] text-white px-4 py-[6.5%] rounded-b-full flex items-center font-semibold text-sm font-poppins">
+              <span>⭐5.0</span>
             </div>
           </div>
+          <div className="ml-[50%] text-left p-8 relative z-20 w-[50%]" >
+            <p className="text-black text-lg font-poppins">
+              "We're very happy that the challenge went well, and we're grateful
+              that we have a partner in Charity Challenge whom we could trust to
+              take the best possible care of our supporters."
+            </p>
+            <h3 className="text-2xl font-bold text-[#1A3A2D] mt-16 font-fraunces">Mustafa Kamal</h3>
+            <span className="text-gray-500 text-sm font-poppins">CEO, Toogle</span>
+          </div>
         </div>
-
-        {/* Flechas debajo del rectángulo blanco */}
-        <div className="flex justify-center mt-4">
-          <button className="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-[#FDD65B] transition-colors border border-gray-200">
-            <svg className="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+      </div>
+      <div className="flex justify-center gap-6 ">
+        <div className="flex items-center justify-center ">
+          <button className="relative p-3 rounded-full bg-transparent group hover:bg-[#FDD65B]/40 transition-colors overflow-visible">
+            <svg className="w-6 h-6 text-[#1A3A2D] relative z-10" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M15 19l-7-7 7-7" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
+            <span className="absolute -bottom-0 -left-0 w-6 h-6 border-2 border-[#FDD65B] border-r-transparent border-t-transparent rounded-bl-full opacity-0 group-hover:opacity-100 transition-all duration-200 pointer-events-none" />
           </button>
-          <button className="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-[#FDD65B] transition-colors border border-gray-200 ml-2">
-            <svg className="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+          <button className="relative p-3 rounded-full bg-transparent group hover:bg-[#FDD65B]/40 transition-colors overflow-visible">
+            <svg className="w-6 h-6 text-[#1A3A2D] relative z-10" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M9 5l7 7-7 7" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
+            <span className="absolute top-0 right-0 w-6 h-6 border-2 border-[#FDD65B] border-l-transparent border-b-transparent rounded-tr-full opacity-0 group-hover:opacity-100 transition-all duration-200 pointer-events-none" />
           </button>
         </div>
       </div>
-    </div>
+      <div className="border-t border-gray-300 mt-20"></div>
+    </section>
   );
-}
+};
+
 
 export default Comentarios;
