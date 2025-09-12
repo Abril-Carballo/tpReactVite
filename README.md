@@ -1,12 +1,24 @@
-# React + Vite
+# TP-REACTVITE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📸 Captura del diseño final
+![Diseño final](./public/img/paginaFinal.png)
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📖 Descripción
+Este proyecto fue desarrollado con **React + Vite** como parte de un trabajo práctico.  
+El objetivo consistió en replicar de manera **100% fiel e idéntica** el diseño entregado, respetando:
 
-## Expanding the ESLint configuration
+- Estructura de la página  
+- Colores  
+- Tipografías  
+- Íconos y logos  
+- Tamaños  
+- Espaciados y alineaciones  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Se trabajó con una arquitectura de componentes reutilizables y organizada dentro de la carpeta `src/components`.
+
+## 🚀 Deploy
+🔗 [Ver sitio en línea](https://tp-react-vite-k8lzjpowj-abrils-projects-af42ef92.vercel.app)
+
+---
+👩‍💻 Desarrollado con React + Vite
