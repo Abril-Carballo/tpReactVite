@@ -8,8 +8,8 @@ const Comentarios = () => {
         {/* Contenedor más chico */}
         <div className="flex items-center w-[70%] bg-white relative">
           {/* Imagen alineada al borde inferior */}
-          <div className="absolute left-0 top-0  z-20">
-            <div className="w-[380px] h-[380px] bg-[#d1bfa7] rounded-b-full overflow-hidden">
+          <div className="absolute left-0 top-0 z-20">
+            <div className="w-[400px] h-[400px] bg-[#d1bfa7] rounded-b-full overflow-hidden">
               <img
                 src="./img/chicoEstrella.jpg"
                 alt="About us"
@@ -20,7 +20,7 @@ const Comentarios = () => {
               <span>⭐5.0</span>
             </div>
           </div>
-          <div className="ml-[50%] text-left p-8 relative z-20 w-[50%]" >
+          <div className="ml-[45%] text-left p-8 pr-4 relative z-10 w-[50%]" >
             <p className="text-black text-lg font-poppins">
               "We're very happy that the challenge went well, and we're grateful
               that we have a partner in Charity Challenge whom we could trust to

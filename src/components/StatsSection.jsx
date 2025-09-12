@@ -25,7 +25,7 @@ const StatsSection = () => {
   ];
 
   return (
-    <section className="py-14 -mt-6 relative" style={{ backgroundColor: '#00715D' }}>
+    <section className="py-14 -mt-16 relative" style={{ backgroundColor: '#00715D' }}>
       <div className="max-w-6xl mx-auto px-8">
         <div className="grid grid-cols-4 gap-8 text-center text-white relative">
           {stats.map((stat, index) => (

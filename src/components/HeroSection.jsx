@@ -55,7 +55,6 @@ const HeroSection = () => {
               </svg>
             </button>
 
-
             {/* Circular Text */}
             <div className="absolute -inset-9 rounded-full flex items-center justify-center">
               <svg className="w-full h-full" viewBox="0 0 120 120">
